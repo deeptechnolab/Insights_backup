@@ -1,0 +1,24 @@
+[
+ {
+  "allow_subquery": 0,
+  "allowed_origins": null,
+  "apply_user_permissions": 0,
+  "auto_execute_query": 0,
+  "docstatus": 0,
+  "doctype": "Insights Settings",
+  "enable_data_store": 0,
+  "enable_permissions": 0,
+  "fiscal_year_start": null,
+  "max_execution_time": 0,
+  "max_memory_usage": 0,
+  "max_records_to_sync": 0,
+  "modified": "2025-06-12 12:06:25.974069",
+  "name": "Insights Settings",
+  "onboarding_complete": 0,
+  "query_result_expiry": 10,
+  "query_result_limit": 1000,
+  "setup_complete": 0,
+  "telegram_api_token": null,
+  "week_starts_on": "Monday"
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Insights Team Member",
+  "modified": "2025-06-12 16:52:12.774143",
+  "name": 1,
+  "parent": "Admin",
+  "parentfield": "team_members",
+  "parenttype": "Insights Team",
+  "user": "Administrator"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Insights Team Member",
+  "modified": "2025-06-12 16:52:12.774143",
+  "name": 2,
+  "parent": "Admin",
+  "parentfield": "team_members",
+  "parenttype": "Insights Team",
+  "user": "harsh@sanskartechnolab.com"
+ }
+]

@@ -1,0 +1,284 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Insights Dashboard v3",
+  "is_public": 0,
+  "is_shared_with_organization": false,
+  "items": "[\n {\n  \"chart\": \"24bm321mba\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"ci84dmb8\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 0,\n   \"y\": 2\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"0tmiinv7jp\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"hnke46pi\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 3,\n   \"y\": 4\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"2upkbesthn\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"9fgln663\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 3,\n   \"y\": 2\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"40iii3ki20\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"1eqo6iuo\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 9,\n   \"y\": 5\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"7itvfqdqcm\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"idw4tmre\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 6,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"80mnkpluln\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"1qdop9nl\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 0,\n   \"y\": 4\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"atphor012g\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"beccmdk1\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 6,\n   \"y\": 5\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"kuttc5rq31\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"lpmw7k71\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 9,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"mafhl8fe4t\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"j1b616fv\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 9,\n   \"y\": 7\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"n6qi7f5jue\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"2jxgpsmk\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 0,\n   \"y\": 6\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"nrg4nqognk\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"m72wfyo7\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 3,\n   \"y\": 6\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"h635s0r45n\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"gfmc1q2i\",\n   \"moved\": false,\n   \"w\": 10,\n   \"x\": 0,\n   \"y\": 26\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"mfek5qd4mu\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"gms7ewjx\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 9\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"c27s8jd0hc\",\n  \"layout\": {\n   \"h\": 9,\n   \"i\": \"aep01h48\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 17\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"iskkvfks2a\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"56db68w8\",\n   \"moved\": false,\n   \"w\": 10,\n   \"x\": 10,\n   \"y\": 26\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"8mlfchfp6c\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"fo3ehrj.\",\n   \"moved\": false,\n   \"w\": 10,\n   \"x\": 0,\n   \"y\": 34\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"4vhblaapu4\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"h4645ua3\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 12,\n   \"y\": 7\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"51b93ra3hl\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"5okf58wy\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 12,\n   \"y\": 5\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"8tp8seac51\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"fcok2b0g\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 6,\n   \"y\": 7\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"asia5pnprl\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"i37whaj9\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 15,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"tj4bri38uv\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"b9aqf3zj\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 12,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"filter_name\": \"Employee\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"6mz58co1\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 1\n  },\n  \"links\": {\n   \"0tmiinv7jp\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"24bm321mba\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"2upkbesthn\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"40iii3ki20\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"4vhblaapu4\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"51b93ra3hl\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"7itvfqdqcm\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"80mnkpluln\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"8mlfchfp6c\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"8tp8seac51\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"asia5pnprl\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"atphor012g\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"c27s8jd0hc\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"h635s0r45n\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"iskkvfks2a\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"kuttc5rq31\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"mafhl8fe4t\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"mfek5qd4mu\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"n6qi7f5jue\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"nrg4nqognk\": \"`1n42bjem2t`.`custom_employee_name`\",\n   \"tj4bri38uv\": \"`1n42bjem2t`.`custom_employee_name`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"2yt1v4ju\",\n   \"moved\": false,\n   \"w\": 18,\n   \"x\": 0,\n   \"y\": 0\n  },\n  \"text\": \"<h1>Task Overview</h1>\",\n  \"type\": \"text\"\n },\n {\n  \"filter_name\": \"Department\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"1yogd5yx\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 8,\n   \"y\": 1\n  },\n  \"links\": {\n   \"0tmiinv7jp\": \"`1n42bjem2t`.`department`\",\n   \"24bm321mba\": \"`1n42bjem2t`.`department`\",\n   \"2upkbesthn\": \"`1n42bjem2t`.`department`\",\n   \"40iii3ki20\": \"`1n42bjem2t`.`department`\",\n   \"4vhblaapu4\": \"`1n42bjem2t`.`department`\",\n   \"51b93ra3hl\": \"`1n42bjem2t`.`department`\",\n   \"7itvfqdqcm\": \"`1n42bjem2t`.`department`\",\n   \"80mnkpluln\": \"`1n42bjem2t`.`department`\",\n   \"8mlfchfp6c\": \"`1n42bjem2t`.`department`\",\n   \"8tp8seac51\": \"`1n42bjem2t`.`department`\",\n   \"asia5pnprl\": \"`1n42bjem2t`.`department`\",\n   \"atphor012g\": \"`1n42bjem2t`.`department`\",\n   \"c27s8jd0hc\": \"`1n42bjem2t`.`department`\",\n   \"h635s0r45n\": \"`1n42bjem2t`.`department`\",\n   \"iskkvfks2a\": \"`1n42bjem2t`.`department`\",\n   \"kuttc5rq31\": \"`1n42bjem2t`.`department`\",\n   \"mafhl8fe4t\": \"`1n42bjem2t`.`department`\",\n   \"mfek5qd4mu\": \"`1n42bjem2t`.`department`\",\n   \"n6qi7f5jue\": \"`1n42bjem2t`.`department`\",\n   \"nrg4nqognk\": \"`1n42bjem2t`.`department`\",\n   \"tj4bri38uv\": \"`1n42bjem2t`.`department`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"filter_name\": \"Creation on\",\n  \"filter_type\": \"Date\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"9f4z3dj9\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 4,\n   \"y\": 1\n  },\n  \"links\": {\n   \"0tmiinv7jp\": \"`1n42bjem2t`.`creation`\",\n   \"24bm321mba\": \"`1n42bjem2t`.`creation`\",\n   \"2upkbesthn\": \"`1n42bjem2t`.`creation`\",\n   \"40iii3ki20\": \"`1n42bjem2t`.`creation`\",\n   \"4vhblaapu4\": \"`1n42bjem2t`.`creation`\",\n   \"51b93ra3hl\": \"`1n42bjem2t`.`creation`\",\n   \"7itvfqdqcm\": \"`1n42bjem2t`.`creation`\",\n   \"80mnkpluln\": \"`1n42bjem2t`.`creation`\",\n   \"8mlfchfp6c\": \"`1n42bjem2t`.`creation`\",\n   \"8tp8seac51\": \"`1n42bjem2t`.`creation`\",\n   \"asia5pnprl\": \"`1n42bjem2t`.`creation`\",\n   \"atphor012g\": \"`1n42bjem2t`.`creation`\",\n   \"c27s8jd0hc\": \"`1n42bjem2t`.`creation`\",\n   \"h635s0r45n\": \"`1n42bjem2t`.`creation`\",\n   \"iskkvfks2a\": \"`1n42bjem2t`.`creation`\",\n   \"kuttc5rq31\": \"`1n42bjem2t`.`creation`\",\n   \"mafhl8fe4t\": \"`1n42bjem2t`.`creation`\",\n   \"mfek5qd4mu\": \"`1n42bjem2t`.`creation`\",\n   \"n6qi7f5jue\": \"`1n42bjem2t`.`creation`\",\n   \"nrg4nqognk\": \"`1n42bjem2t`.`creation`\",\n   \"tj4bri38uv\": \"`1n42bjem2t`.`creation`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"filter_name\": \"Designation\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"ij7sy538\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 12,\n   \"y\": 1\n  },\n  \"links\": {\n   \"0tmiinv7jp\": \"`1n42bjem2t`.`custom_designation`\",\n   \"24bm321mba\": \"`1n42bjem2t`.`custom_designation`\",\n   \"2upkbesthn\": \"`1n42bjem2t`.`custom_designation`\",\n   \"40iii3ki20\": \"`1n42bjem2t`.`custom_designation`\",\n   \"4vhblaapu4\": \"`1n42bjem2t`.`custom_designation`\",\n   \"51b93ra3hl\": \"`1n42bjem2t`.`custom_designation`\",\n   \"7itvfqdqcm\": \"`1n42bjem2t`.`custom_designation`\",\n   \"80mnkpluln\": \"`1n42bjem2t`.`custom_designation`\",\n   \"8mlfchfp6c\": \"`1n42bjem2t`.`custom_designation`\",\n   \"8tp8seac51\": \"`1n42bjem2t`.`custom_designation`\",\n   \"asia5pnprl\": \"`1n42bjem2t`.`custom_designation`\",\n   \"atphor012g\": \"`1n42bjem2t`.`custom_designation`\",\n   \"c27s8jd0hc\": \"`1n42bjem2t`.`custom_designation`\",\n   \"h635s0r45n\": \"`1n42bjem2t`.`custom_designation`\",\n   \"iskkvfks2a\": \"`1n42bjem2t`.`custom_designation`\",\n   \"kuttc5rq31\": \"`1n42bjem2t`.`custom_designation`\",\n   \"mafhl8fe4t\": \"`1n42bjem2t`.`custom_designation`\",\n   \"mfek5qd4mu\": \"`1n42bjem2t`.`custom_designation`\",\n   \"n6qi7f5jue\": \"`1n42bjem2t`.`custom_designation`\",\n   \"nrg4nqognk\": \"`1n42bjem2t`.`custom_designation`\",\n   \"tj4bri38uv\": \"`1n42bjem2t`.`custom_designation`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"filter_name\": \"Employee Status\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"cx3fjb1p\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 16,\n   \"y\": 1\n  },\n  \"links\": {\n   \"0tmiinv7jp\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"24bm321mba\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"2upkbesthn\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"40iii3ki20\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"4vhblaapu4\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"51b93ra3hl\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"7itvfqdqcm\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"80mnkpluln\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"8mlfchfp6c\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"8tp8seac51\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"asia5pnprl\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"atphor012g\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"c27s8jd0hc\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"h635s0r45n\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"iskkvfks2a\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"kuttc5rq31\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"mafhl8fe4t\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"mfek5qd4mu\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"n6qi7f5jue\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"nrg4nqognk\": \"`1n42bjem2t`.`tabemployee_status`\",\n   \"tj4bri38uv\": \"`1n42bjem2t`.`tabemployee_status`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"filter_name\": \"Type\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"i3bi5mrh\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 16,\n   \"y\": 2\n  },\n  \"links\": {\n   \"0tmiinv7jp\": \"`1n42bjem2t`.`type`\",\n   \"24bm321mba\": \"`1n42bjem2t`.`type`\",\n   \"2upkbesthn\": \"`1n42bjem2t`.`type`\",\n   \"40iii3ki20\": \"`1n42bjem2t`.`type`\",\n   \"4vhblaapu4\": \"`1n42bjem2t`.`type`\",\n   \"51b93ra3hl\": \"`1n42bjem2t`.`type`\",\n   \"7itvfqdqcm\": \"`1n42bjem2t`.`type`\",\n   \"80mnkpluln\": \"`1n42bjem2t`.`type`\",\n   \"8mlfchfp6c\": \"`1n42bjem2t`.`type`\",\n   \"8tp8seac51\": \"`1n42bjem2t`.`type`\",\n   \"asia5pnprl\": \"`1n42bjem2t`.`type`\",\n   \"atphor012g\": \"`1n42bjem2t`.`type`\",\n   \"c27s8jd0hc\": \"`1n42bjem2t`.`type`\",\n   \"h635s0r45n\": \"`1n42bjem2t`.`type`\",\n   \"iskkvfks2a\": \"`1n42bjem2t`.`type`\",\n   \"kuttc5rq31\": \"`1n42bjem2t`.`type`\",\n   \"mafhl8fe4t\": \"`1n42bjem2t`.`type`\",\n   \"mfek5qd4mu\": \"`1n42bjem2t`.`type`\",\n   \"n6qi7f5jue\": \"`1n42bjem2t`.`type`\",\n   \"nrg4nqognk\": \"`1n42bjem2t`.`type`\",\n   \"tj4bri38uv\": \"`1n42bjem2t`.`type`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"filter_name\": \"Priority\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"6ncvuwax\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 8,\n   \"y\": 2\n  },\n  \"links\": {\n   \"0tmiinv7jp\": \"`1n42bjem2t`.`priority`\",\n   \"24bm321mba\": \"`1n42bjem2t`.`priority`\",\n   \"2upkbesthn\": \"`1n42bjem2t`.`priority`\",\n   \"40iii3ki20\": \"`1n42bjem2t`.`priority`\",\n   \"4vhblaapu4\": \"`1n42bjem2t`.`priority`\",\n   \"51b93ra3hl\": \"`1n42bjem2t`.`priority`\",\n   \"7itvfqdqcm\": \"`1n42bjem2t`.`priority`\",\n   \"80mnkpluln\": \"`1n42bjem2t`.`priority`\",\n   \"8mlfchfp6c\": \"`1n42bjem2t`.`priority`\",\n   \"8tp8seac51\": \"`1n42bjem2t`.`priority`\",\n   \"asia5pnprl\": \"`1n42bjem2t`.`priority`\",\n   \"atphor012g\": \"`1n42bjem2t`.`priority`\",\n   \"c27s8jd0hc\": \"`1n42bjem2t`.`priority`\",\n   \"h635s0r45n\": \"`1n42bjem2t`.`priority`\",\n   \"iskkvfks2a\": \"`1n42bjem2t`.`priority`\",\n   \"kuttc5rq31\": \"`1n42bjem2t`.`priority`\",\n   \"mafhl8fe4t\": \"`1n42bjem2t`.`priority`\",\n   \"mfek5qd4mu\": \"`1n42bjem2t`.`priority`\",\n   \"n6qi7f5jue\": \"`1n42bjem2t`.`priority`\",\n   \"nrg4nqognk\": \"`1n42bjem2t`.`priority`\",\n   \"tj4bri38uv\": \"`1n42bjem2t`.`priority`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"filter_name\": \"Template\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"k92o4zsb\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 12,\n   \"y\": 2\n  },\n  \"links\": {\n   \"0tmiinv7jp\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"24bm321mba\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"2upkbesthn\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"40iii3ki20\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"4vhblaapu4\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"51b93ra3hl\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"7itvfqdqcm\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"80mnkpluln\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"8mlfchfp6c\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"8tp8seac51\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"asia5pnprl\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"atphor012g\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"c27s8jd0hc\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"h635s0r45n\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"iskkvfks2a\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"kuttc5rq31\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"mafhl8fe4t\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"mfek5qd4mu\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"n6qi7f5jue\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"nrg4nqognk\": \"`1n42bjem2t`.`custom_task_assignment_template`\",\n   \"tj4bri38uv\": \"`1n42bjem2t`.`custom_task_assignment_template`\"\n  },\n  \"type\": \"filter\"\n }\n]",
+  "linked_charts": [
+   {
+    "chart": "24bm321mba",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "0tmiinv7jp",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "2upkbesthn",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "40iii3ki20",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "7itvfqdqcm",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "80mnkpluln",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "atphor012g",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "kuttc5rq31",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "mafhl8fe4t",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "n6qi7f5jue",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "nrg4nqognk",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "h635s0r45n",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "mfek5qd4mu",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "c27s8jd0hc",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "iskkvfks2a",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "8mlfchfp6c",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "4vhblaapu4",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "51b93ra3hl",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "8tp8seac51",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "asia5pnprl",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "tj4bri38uv",
+    "parent": "91t6mglb0r",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   }
+  ],
+  "modified": "2025-06-13 17:25:18.288734",
+  "name": "91t6mglb0r",
+  "old_name": null,
+  "people_with_access": [],
+  "preview_image": null,
+  "read_only": false,
+  "share_link": null,
+  "title": "Task Dashboard",
+  "workbook": "1"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Insights Dashboard v3",
+  "is_public": 0,
+  "is_shared_with_organization": false,
+  "items": "[\n {\n  \"chart\": \"90041bgv29\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"4bqi0pac\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 2,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"ag6jquohgm\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"ahc9dcvt\",\n   \"moved\": false,\n   \"w\": 10,\n   \"x\": 0,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"filter_name\": \"Date Wise Filter\",\n  \"filter_type\": \"Date\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"8xrv6f3z\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 16,\n   \"y\": 0\n  },\n  \"links\": {\n   \"90041bgv29\": \"`8gslq3mep2`.`creation`\",\n   \"ag6jquohgm\": \"`8gslq3mep2`.`creation`\",\n   \"fmi2tr0s7s\": \"`8gslq3mep2`.`creation`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"chart\": \"fmi2tr0s7s\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"6ait2dok\",\n   \"moved\": false,\n   \"w\": 10,\n   \"x\": 10,\n   \"y\": 2\n  },\n  \"type\": \"chart\"\n },\n {\n  \"filter_name\": \"Branch Wise Filter\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"9eehieqm\",\n   \"moved\": false,\n   \"w\": 7,\n   \"x\": 13,\n   \"y\": 1\n  },\n  \"links\": {\n   \"90041bgv29\": \"`8gslq3mep2`.`branch`\",\n   \"ag6jquohgm\": \"`8gslq3mep2`.`branch`\",\n   \"fmi2tr0s7s\": \"`8gslq3mep2`.`branch`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"chart\": \"14uq9573uo\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"7z7108z1\",\n   \"moved\": false,\n   \"w\": 2,\n   \"x\": 0,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n }\n]",
+  "linked_charts": [
+   {
+    "chart": "90041bgv29",
+    "parent": "cgm5ulmhok",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "ag6jquohgm",
+    "parent": "cgm5ulmhok",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "fmi2tr0s7s",
+    "parent": "cgm5ulmhok",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "14uq9573uo",
+    "parent": "cgm5ulmhok",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   }
+  ],
+  "modified": "2025-06-12 15:29:25.606496",
+  "name": "cgm5ulmhok",
+  "old_name": null,
+  "people_with_access": [],
+  "preview_image": "/private/files/cgm5ulmhok-preview.jpeg?b7b8",
+  "read_only": false,
+  "share_link": null,
+  "title": "HR Dashboard",
+  "workbook": "1"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Insights Dashboard v3",
+  "is_public": 0,
+  "is_shared_with_organization": false,
+  "items": "[\n {\n  \"chart\": \"90041bgv29\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"7tozr0a6\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 0,\n   \"y\": 2\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"ag6jquohgm\",\n  \"layout\": {\n   \"h\": 9,\n   \"i\": \"k9mfrfn8\",\n   \"moved\": false,\n   \"w\": 6,\n   \"x\": 0,\n   \"y\": 4\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"fmi2tr0s7s\",\n  \"layout\": {\n   \"h\": 9,\n   \"i\": \"yakaz1q.\",\n   \"moved\": false,\n   \"w\": 14,\n   \"x\": 6,\n   \"y\": 4\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"14uq9573uo\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"75vkfunj\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 3,\n   \"y\": 2\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"rdtmsprasp\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"bginkin7\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 6,\n   \"y\": 2\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"s9v49gou95\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"fzo4n6uv\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 9,\n   \"y\": 2\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"ssdra5ki6u\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"1cj2la2b\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 12,\n   \"y\": 2\n  },\n  \"type\": \"chart\"\n },\n {\n  \"filter_name\": \"Select the Date \",\n  \"filter_type\": \"Date\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"de3gk9bc\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 1\n  },\n  \"links\": {\n   \"14uq9573uo\": \"`8gslq3mep2`.`creation`\",\n   \"90041bgv29\": \"`8gslq3mep2`.`creation`\",\n   \"ag6jquohgm\": \"`8gslq3mep2`.`creation`\",\n   \"fmi2tr0s7s\": \"`8gslq3mep2`.`creation`\",\n   \"rdtmsprasp\": \"`8gslq3mep2`.`creation`\",\n   \"s9v49gou95\": \"`s9qgdghhro`.`creation`\",\n   \"ssdra5ki6u\": \"`8gslq3mep2`.`creation`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"filter_name\": \"Select the Branch\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"89a6tst3\",\n   \"moved\": false,\n   \"w\": 6,\n   \"x\": 4,\n   \"y\": 1\n  },\n  \"links\": {\n   \"14uq9573uo\": \"`8gslq3mep2`.`branch`\",\n   \"90041bgv29\": \"`8gslq3mep2`.`branch`\",\n   \"ag6jquohgm\": \"`8gslq3mep2`.`branch`\",\n   \"fmi2tr0s7s\": \"`8gslq3mep2`.`branch`\",\n   \"rdtmsprasp\": \"`8gslq3mep2`.`branch`\",\n   \"s9v49gou95\": \"`s9qgdghhro`.`branch`\",\n   \"ssdra5ki6u\": \"`8gslq3mep2`.`branch`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"filter_name\": \"Company\",\n  \"filter_type\": \"String\",\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"hew2cb53\",\n   \"moved\": false,\n   \"w\": 3,\n   \"x\": 10,\n   \"y\": 1\n  },\n  \"links\": {\n   \"14uq9573uo\": \"`8gslq3mep2`.`company`\",\n   \"90041bgv29\": \"`8gslq3mep2`.`company`\",\n   \"ag6jquohgm\": \"`8gslq3mep2`.`company`\",\n   \"fmi2tr0s7s\": \"`8gslq3mep2`.`company`\",\n   \"rdtmsprasp\": \"`8gslq3mep2`.`company`\",\n   \"s9v49gou95\": \"`s9qgdghhro`.`company`\",\n   \"ssdra5ki6u\": \"`8gslq3mep2`.`company`\"\n  },\n  \"type\": \"filter\"\n },\n {\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"2tm3qizk\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 0\n  },\n  \"text\": \"<h1>Employee Overview</h1>\",\n  \"type\": \"text\"\n },\n {\n  \"layout\": {\n   \"h\": 1,\n   \"i\": \"32ksg1i9\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 13\n  },\n  \"text\": \"<h1>Attendance Summary</h1>\",\n  \"type\": \"text\"\n },\n {\n  \"chart\": \"7djbk8opia\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"im8ik5z1\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 14\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"le5lih2ql6\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"lzwnijy1\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 20\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"2gmr4qajbm\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"4qb2e4ha\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 16\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"bhbp9jcvdc\",\n  \"layout\": {\n   \"h\": 2,\n   \"i\": \"1dsor24v\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 18\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"g68anj9gf9\",\n  \"layout\": {\n   \"h\": 9,\n   \"i\": \"2olih4wf\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 23\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"smchkpii00\",\n  \"layout\": {\n   \"h\": 9,\n   \"i\": \"am2am0q1\",\n   \"moved\": false,\n   \"w\": 16,\n   \"x\": 4,\n   \"y\": 14\n  },\n  \"type\": \"chart\"\n }\n]",
+  "linked_charts": [
+   {
+    "chart": "90041bgv29",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "ag6jquohgm",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "fmi2tr0s7s",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "14uq9573uo",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "rdtmsprasp",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "s9v49gou95",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "ssdra5ki6u",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "7djbk8opia",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "le5lih2ql6",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "2gmr4qajbm",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "bhbp9jcvdc",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "g68anj9gf9",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "smchkpii00",
+    "parent": "bn715p7jqj",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   }
+  ],
+  "modified": "2025-06-13 09:54:51.104742",
+  "name": "bn715p7jqj",
+  "old_name": null,
+  "people_with_access": [],
+  "preview_image": null,
+  "read_only": false,
+  "share_link": null,
+  "title": "HR Dashboard",
+  "workbook": "2"
+ }
+]
