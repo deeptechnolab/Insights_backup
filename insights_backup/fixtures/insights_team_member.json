@@ -2,8 +2,8 @@
  {
   "docstatus": 0,
   "doctype": "Insights Team Member",
-  "modified": "2025-06-12 16:52:12.774143",
-  "name": 1,
+  "modified": "2025-06-18 11:02:44.943445",
+  "name": 49,
   "parent": "Admin",
   "parentfield": "team_members",
   "parenttype": "Insights Team",
@@ -12,11 +12,21 @@
  {
   "docstatus": 0,
   "doctype": "Insights Team Member",
-  "modified": "2025-06-12 16:52:12.774143",
-  "name": 2,
+  "modified": "2025-06-18 11:02:44.943445",
+  "name": 50,
   "parent": "Admin",
   "parentfield": "team_members",
   "parenttype": "Insights Team",
   "user": "harsh@sanskartechnolab.com"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Insights Team Member",
+  "modified": "2025-06-18 11:02:44.943445",
+  "name": 51,
+  "parent": "Admin",
+  "parentfield": "team_members",
+  "parenttype": "Insights Team",
+  "user": "naveen@myfastags.com"
  }
 ]

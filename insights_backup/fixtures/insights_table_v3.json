@@ -3,6 +3,28 @@
   "data_source": "Site DB",
   "docstatus": 0,
   "doctype": "Insights Table v3",
+  "label": "tabLead List",
+  "last_synced_on": null,
+  "modified": "2025-06-16 18:18:51.655292",
+  "name": "a2d64d43d6",
+  "stored": 0,
+  "table": "tabLead List"
+ },
+ {
+  "data_source": "Site DB",
+  "docstatus": 0,
+  "doctype": "Insights Table v3",
+  "label": "tabRoute Allocation",
+  "last_synced_on": null,
+  "modified": "2025-06-16 18:18:51.679335",
+  "name": "258f7c0214",
+  "stored": 0,
+  "table": "tabRoute Allocation"
+ },
+ {
+  "data_source": "Site DB",
+  "docstatus": 0,
+  "doctype": "Insights Table v3",
   "label": "tabCurrency Exchange Settings Result",
   "last_synced_on": null,
   "modified": "2025-06-12 12:07:43.513690",

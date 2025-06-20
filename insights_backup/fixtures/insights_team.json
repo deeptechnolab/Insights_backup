@@ -2,7 +2,7 @@
  {
   "docstatus": 0,
   "doctype": "Insights Team",
-  "modified": "2025-06-12 16:52:12.774143",
+  "modified": "2025-06-18 11:02:44.943445",
   "name": "Admin",
   "team_members": [
    {
@@ -16,6 +16,12 @@
     "parentfield": "team_members",
     "parenttype": "Insights Team",
     "user": "harsh@sanskartechnolab.com"
+   },
+   {
+    "parent": "Admin",
+    "parentfield": "team_members",
+    "parenttype": "Insights Team",
+    "user": "naveen@myfastags.com"
    }
   ],
   "team_name": "Admin",
