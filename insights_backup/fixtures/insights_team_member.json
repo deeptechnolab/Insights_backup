@@ -2,7 +2,7 @@
  {
   "docstatus": 0,
   "doctype": "Insights Team Member",
-  "modified": "2025-06-18 11:02:44.943445",
+  "modified": "2025-06-23 16:17:05.677199",
   "name": 49,
   "parent": "Admin",
   "parentfield": "team_members",
@@ -12,7 +12,7 @@
  {
   "docstatus": 0,
   "doctype": "Insights Team Member",
-  "modified": "2025-06-18 11:02:44.943445",
+  "modified": "2025-06-23 16:17:05.677199",
   "name": 50,
   "parent": "Admin",
   "parentfield": "team_members",
@@ -22,11 +22,21 @@
  {
   "docstatus": 0,
   "doctype": "Insights Team Member",
-  "modified": "2025-06-18 11:02:44.943445",
+  "modified": "2025-06-23 16:17:05.677199",
   "name": 51,
   "parent": "Admin",
   "parentfield": "team_members",
   "parenttype": "Insights Team",
   "user": "naveen@myfastags.com"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Insights Team Member",
+  "modified": "2025-06-23 16:17:05.677199",
+  "name": 53,
+  "parent": "Admin",
+  "parentfield": "team_members",
+  "parenttype": "Insights Team",
+  "user": "arpana.rajput@silverbluewater.com"
  }
 ]

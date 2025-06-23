@@ -2,7 +2,7 @@
  {
   "docstatus": 0,
   "doctype": "Insights Team",
-  "modified": "2025-06-18 11:02:44.943445",
+  "modified": "2025-06-23 16:17:05.677199",
   "name": "Admin",
   "team_members": [
    {
@@ -22,9 +22,24 @@
     "parentfield": "team_members",
     "parenttype": "Insights Team",
     "user": "naveen@myfastags.com"
+   },
+   {
+    "parent": "Admin",
+    "parentfield": "team_members",
+    "parenttype": "Insights Team",
+    "user": "arpana.rajput@silverbluewater.com"
    }
   ],
   "team_name": "Admin",
+  "team_permissions": []
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Insights Team",
+  "modified": "2025-06-23 12:49:55.963893",
+  "name": "Sales Teams",
+  "team_members": [],
+  "team_name": "Sales Teams",
   "team_permissions": []
  }
 ]
