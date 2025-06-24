@@ -88,7 +88,7 @@ app_license = "mit"
 # Uninstallation
 # ------------
 
-# before_uninstall = "insights_backup.uninstall.before_uninstall"
+before_uninstall = "insights_backup.uninstall.cleanup_insights_data"
 # after_uninstall = "insights_backup.uninstall.after_uninstall"
 
 # Integration Setup
@@ -243,44 +243,40 @@ app_license = "mit"
 # }
 
 fixtures = [
-{"dt":"Insights Workbook"},
-{"dt":"Insights Dashboard v3"},
-{"dt":"Insights Alert"},
-{"dt":"Insights Dashboard Chart v3"},
-{"dt":"Insights Data Source v3"},
-{"dt":"Insights Chart v3"},
-{"dt":"Insights Query v3"},
-{"dt":"Insights Settings"},
-{"dt":"Insights Table Import Log"},
-
-
-{"dt":"Insights User Invitation"},
-{"dt":"Insights Team"},
-{"dt":"Insights Table v3"},
-{"dt":"Insights Resource Permission"},
-{"dt":"Insights Query Execution Log"},
-{"dt":"Insights Table Link v3"},
-{"dt":"Insights Chart"},
-{"dt":"Insights Notebook Page"},
-{"dt":"Insights Query"},
-
-
-{"dt":"Insights Query Result"},
-{"dt":"Insights Dashboard Item"},
-{"dt":"Insights Table Link"},
-{"dt":"Insights Query Transform"},
-{"dt":"Insights Table"},
-{"dt":"Insights Query Variable"},
-{"dt":"Insights Dashboard"},
-{"dt":"Insights Notebook"},
-{"dt":"Insights Table Import"},
-
-
-
-{"dt":"Insights Data Source"},
-{"dt":"Insights Team Member"},
-{"dt":"Insights Query Chart"},
-{"dt":"Insights Table Column"},
-{"dt":"Insights Query Column"},
-{"dt":"Insights Query Table"},
+    {
+        "dt": "Insights Workbook",
+        "fields": ["name", "workbook_title"],  # Include title to map in logs
+    },
+    {"dt": "Insights Dashboard v3"},
+    {"dt": "Insights Alert"},
+    {"dt": "Insights Dashboard Chart v3"},
+    {"dt": "Insights Data Source v3"},
+    {"dt": "Insights Chart v3"},
+    {"dt": "Insights Query v3"},
+    {"dt": "Insights Settings"},
+    {"dt": "Insights Table Import Log"},
+    {"dt": "Insights User Invitation"},
+    {"dt": "Insights Team"},
+    {"dt": "Insights Table v3"},
+    {"dt": "Insights Resource Permission"},
+    {"dt": "Insights Query Execution Log"},
+    {"dt": "Insights Table Link v3"},
+    {"dt": "Insights Chart"},
+    {"dt": "Insights Notebook Page"},
+    {"dt": "Insights Query"},
+    {"dt": "Insights Query Result"},
+    {"dt": "Insights Dashboard Item"},
+    {"dt": "Insights Table Link"},
+    {"dt": "Insights Query Transform"},
+    {"dt": "Insights Table"},
+    {"dt": "Insights Query Variable"},
+    {"dt": "Insights Dashboard"},
+    {"dt": "Insights Notebook"},
+    {"dt": "Insights Table Import"},
+    {"dt": "Insights Data Source"},
+    {"dt": "Insights Team Member"},
+    {"dt": "Insights Query Chart"},
+    {"dt": "Insights Table Column"},
+    {"dt": "Insights Query Column"},
+    {"dt": "Insights Query Table"},
 ]
