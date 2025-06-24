@@ -30,6 +30,16 @@
   "parenttype": "Insights Dashboard v3"
  },
  {
+  "chart": "0edctuq7ch",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.874952",
+  "name": "jvi71cbn47",
+  "parent": "qd9c0845bd",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
   "chart": "ag6jquohgm",
   "docstatus": 0,
   "doctype": "Insights Dashboard Chart v3",
@@ -56,6 +66,16 @@
   "modified": "2025-06-23 18:13:58.359489",
   "name": "u4fkaa8ejm",
   "parent": "91t6mglb0r",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
+  "chart": "9aauft3d8m",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.875302",
+  "name": "jviqii1i1r",
+  "parent": "qd9c0845bd",
   "parentfield": "linked_charts",
   "parenttype": "Insights Dashboard v3"
  },
@@ -90,6 +110,16 @@
   "parenttype": "Insights Dashboard v3"
  },
  {
+  "chart": "a5dlv3npr8",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.875597",
+  "name": "jviov4r18c",
+  "parent": "qd9c0845bd",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
   "chart": "14uq9573uo",
   "docstatus": 0,
   "doctype": "Insights Dashboard Chart v3",
@@ -116,6 +146,16 @@
   "modified": "2025-06-23 18:13:58.360486",
   "name": "u4f8ldmg6r",
   "parent": "91t6mglb0r",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
+  "chart": "ajj2o5qqsn",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.875915",
+  "name": "jviog81o0d",
+  "parent": "qd9c0845bd",
   "parentfield": "linked_charts",
   "parenttype": "Insights Dashboard v3"
  },
@@ -150,6 +190,16 @@
   "parenttype": "Insights Dashboard v3"
  },
  {
+  "chart": "egit1kmd6r",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.876241",
+  "name": "jvil3vvri4",
+  "parent": "qd9c0845bd",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
   "chart": "s9v49gou95",
   "docstatus": 0,
   "doctype": "Insights Dashboard Chart v3",
@@ -176,6 +226,16 @@
   "modified": "2025-06-23 18:13:58.361444",
   "name": "u4f78vsnh2",
   "parent": "91t6mglb0r",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
+  "chart": "gj5o8oi5d3",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.876537",
+  "name": "jvisihajb1",
+  "parent": "qd9c0845bd",
   "parentfield": "linked_charts",
   "parenttype": "Insights Dashboard v3"
  },
@@ -210,6 +270,16 @@
   "parenttype": "Insights Dashboard v3"
  },
  {
+  "chart": "habm9cued4",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.876828",
+  "name": "jvi0onggm9",
+  "parent": "qd9c0845bd",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
   "chart": "7djbk8opia",
   "docstatus": 0,
   "doctype": "Insights Dashboard Chart v3",
@@ -236,6 +306,16 @@
   "modified": "2025-06-23 18:13:58.362718",
   "name": "u4ff0odrki",
   "parent": "91t6mglb0r",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
+  "chart": "jubkchjk8s",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.877104",
+  "name": "jvij3a7lu2",
+  "parent": "qd9c0845bd",
   "parentfield": "linked_charts",
   "parenttype": "Insights Dashboard v3"
  },
@@ -270,6 +350,16 @@
   "parenttype": "Insights Dashboard v3"
  },
  {
+  "chart": "s336n3871p",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.877372",
+  "name": "jvi2u3lqsm",
+  "parent": "qd9c0845bd",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
   "chart": "2gmr4qajbm",
   "docstatus": 0,
   "doctype": "Insights Dashboard Chart v3",
@@ -296,6 +386,16 @@
   "modified": "2025-06-23 18:13:58.364223",
   "name": "u4fvqpaeeh",
   "parent": "91t6mglb0r",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
+  "chart": "taah4hem99",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.877636",
+  "name": "jvinuus3ve",
+  "parent": "qd9c0845bd",
   "parentfield": "linked_charts",
   "parenttype": "Insights Dashboard v3"
  },
@@ -330,6 +430,16 @@
   "parenttype": "Insights Dashboard v3"
  },
  {
+  "chart": "1kqju46fae",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.877907",
+  "name": "jvivucqhob",
+  "parent": "qd9c0845bd",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
   "chart": "g68anj9gf9",
   "docstatus": 0,
   "doctype": "Insights Dashboard Chart v3",
@@ -356,6 +466,16 @@
   "modified": "2025-06-23 18:13:58.365676",
   "name": "u4f93agbj4",
   "parent": "91t6mglb0r",
+  "parentfield": "linked_charts",
+  "parenttype": "Insights Dashboard v3"
+ },
+ {
+  "chart": "fkfduhqc5p",
+  "docstatus": 0,
+  "doctype": "Insights Dashboard Chart v3",
+  "modified": "2025-06-24 15:47:21.878188",
+  "name": "jvi4e6uj25",
+  "parent": "qd9c0845bd",
   "parentfield": "linked_charts",
   "parenttype": "Insights Dashboard v3"
  },
