@@ -249,7 +249,7 @@ fixtures = [
 {"dt":"Insights Dashboard v3"},
 # {"dt":"Insights Dashboard Chart v3"},
 # {"dt":"Insights Alert"},
-# {"dt":"Insights Data Source v3"},
+{"dt":"Insights Data Source v3"},
 # {"dt":"Insights Settings"},
 # {"dt":"Insights Table Import Log"},
 
@@ -276,7 +276,7 @@ fixtures = [
 
 
 
-# {"dt":"Insights Data Source"},
+{"dt":"Insights Data Source"},
 # {"dt":"Insights Team Member"},
 # {"dt":"Insights Query Chart"},
 # {"dt":"Insights Table Column"},
