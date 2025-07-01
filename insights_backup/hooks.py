@@ -243,43 +243,62 @@ before_uninstall = "insights_backup.uninstall.cleanup_insights_data"
 # }
 
 fixtures = [
-{"dt":"Insights Workbook"},
-{"dt":"Insights Chart v3"},
-{"dt":"Insights Query v3"},
-{"dt":"Insights Dashboard v3"},
-# {"dt":"Insights Dashboard Chart v3"},
-# {"dt":"Insights Alert"},
-{"dt":"Insights Data Source v3"},
-# {"dt":"Insights Settings"},
-# {"dt":"Insights Table Import Log"},
-
-
-# {"dt":"Insights User Invitation"},
-# {"dt":"Insights Team"},
-# {"dt":"Insights Table v3"},
-# {"dt":"Insights Resource Permission"},
-# {"dt":"Insights Query Execution Log"},
-# {"dt":"Insights Chart"},
-# {"dt":"Insights Notebook Page"},
-# {"dt":"Insights Query"},
-
-
-# {"dt":"Insights Query Result"},
-# {"dt":"Insights Dashboard Item"},
-# {"dt":"Insights Table Link"},
-# {"dt":"Insights Query Transform"},
-# {"dt":"Insights Table"},
-# {"dt":"Insights Query Variable"},
-# {"dt":"Insights Dashboard"},
-# {"dt":"Insights Notebook"},
-# {"dt":"Insights Table Import"},
-
-
-
-{"dt":"Insights Data Source"},
-# {"dt":"Insights Team Member"},
-# {"dt":"Insights Query Chart"},
-# {"dt":"Insights Table Column"},
-# {"dt":"Insights Query Column"},
-# {"dt":"Insights Query Table"},
+    {"dt": "Insights Workbook"},
+    {"dt": "Insights Chart v3"},
+    {"dt": "Workspace", "filters": [["title", "=", "Dashboards"]]},
+    {"dt": "Insights Query v3"},
+    {"dt": "Insights Dashboard v3"},
+    # {"dt":"Insights Dashboard Chart v3"},
+    # {"dt":"Insights Alert"},
+    {"dt": "Insights Data Source v3"},
+    # {"dt":"Insights Settings"},
+    # {"dt":"Insights Table Import Log"},
+    # {"dt":"Insights User Invitation"},
+    # {"dt":"Insights Team"},
+    # {"dt":"Insights Table v3"},
+    # {"dt":"Insights Resource Permission"},
+    # {"dt":"Insights Query Execution Log"},
+    # {"dt":"Insights Chart"},
+    # {"dt":"Insights Notebook Page"},
+    # {"dt":"Insights Query"},
+    # {"dt":"Insights Query Result"},
+    # {"dt":"Insights Dashboard Item"},
+    # {"dt":"Insights Table Link"},
+    # {"dt":"Insights Query Transform"},
+    # {"dt":"Insights Table"},
+    # {"dt":"Insights Query Variable"},
+    # {"dt":"Insights Dashboard"},
+    # {"dt":"Insights Notebook"},
+    # {"dt":"Insights Table Import"},
+    {"dt": "Insights Data Source"},
+    # {"dt":"Insights Team Member"},
+    # {"dt":"Insights Query Chart"},
+    # {"dt":"Insights Table Column"},
+    # {"dt":"Insights Query Column"},
+    # {"dt":"Insights Query Table"},
 ]
+
+# fixtures = [
+#     {
+#         "doctype": "Insights Workbook",
+#         "filters": [["name", "like", "Workbook-%"]],
+#     },
+#     {
+#         "doctype": "Insights Chart v3",
+#         "filters": [["workbook", "like", "Workbook-%"]],
+#     },
+#     {
+#         "doctype": "Insights Query v3",
+#         "filters": [["workbook", "like", "Workbook-%"]],
+#     },
+#     {
+#         "doctype": "Insights Data Source v3",
+#     },
+#     {
+#         "doctype": "Insights Data Source",
+#     },
+#     {
+#         "doctype": "Workspace",
+#         "filters": [["title", "=", "Dashboards"]],
+#     },
+# ]

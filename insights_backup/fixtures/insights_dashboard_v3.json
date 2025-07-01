@@ -4,7 +4,7 @@
   "doctype": "Insights Dashboard v3",
   "is_public": 0,
   "is_shared_with_organization": false,
-  "items": "[\n {\n  \"chart\": \"0edctuq7ch\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"6qgwfzk0\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"9aauft3d8m\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"3r8sxmug\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 4,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"a5dlv3npr8\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"gmvsif75\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 8,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"ajj2o5qqsn\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"5lg3ybhg\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 12,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"egit1kmd6r\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"l6npbgrm\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 4,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"gj5o8oi5d3\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"jfofbulp\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"habm9cued4\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"6dcq9ldu\",\n   \"moved\": false,\n   \"w\": 10,\n   \"x\": 0,\n   \"y\": 17\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"jubkchjk8s\",\n  \"layout\": {\n   \"h\": 11,\n   \"i\": \"f857y0g1\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 6\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"s336n3871p\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"2n3mf6j6\",\n   \"moved\": false,\n   \"w\": 10,\n   \"x\": 10,\n   \"y\": 17\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"taah4hem99\",\n  \"layout\": {\n   \"h\": 11,\n   \"i\": \"29wlkmm5\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 25\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"1kqju46fae\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"4gu7san0\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 12,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"fkfduhqc5p\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"hqfex758\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 8,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n }\n]",
+  "items": "[\n {\n  \"chart\": \"0edctuq7ch\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"6qgwfzk0\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"9aauft3d8m\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"3r8sxmug\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 4,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"a5dlv3npr8\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"gmvsif75\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 8,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"ajj2o5qqsn\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"5lg3ybhg\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 12,\n   \"y\": 0\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"egit1kmd6r\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"l6npbgrm\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 4,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"gj5o8oi5d3\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"jfofbulp\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 0,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"habm9cued4\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"6dcq9ldu\",\n   \"moved\": false,\n   \"w\": 10,\n   \"x\": 0,\n   \"y\": 17\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"jubkchjk8s\",\n  \"layout\": {\n   \"h\": 11,\n   \"i\": \"f857y0g1\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 6\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"s336n3871p\",\n  \"layout\": {\n   \"h\": 8,\n   \"i\": \"2n3mf6j6\",\n   \"moved\": false,\n   \"w\": 10,\n   \"x\": 10,\n   \"y\": 17\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"taah4hem99\",\n  \"layout\": {\n   \"h\": 11,\n   \"i\": \"29wlkmm5\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 25\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"1kqju46fae\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"4gu7san0\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 12,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"fkfduhqc5p\",\n  \"layout\": {\n   \"h\": 3,\n   \"i\": \"hqfex758\",\n   \"moved\": false,\n   \"w\": 4,\n   \"x\": 8,\n   \"y\": 3\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"cbi2joflhf\",\n  \"layout\": {\n   \"h\": 12,\n   \"i\": \"a10ifti6\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 36\n  },\n  \"type\": \"chart\"\n },\n {\n  \"chart\": \"1qpoaenup3\",\n  \"layout\": {\n   \"h\": 14,\n   \"i\": \"leul5ja5\",\n   \"moved\": false,\n   \"w\": 20,\n   \"x\": 0,\n   \"y\": 48\n  },\n  \"type\": \"chart\"\n }\n]",
   "linked_charts": [
    {
     "chart": "0edctuq7ch",
@@ -77,9 +77,21 @@
     "parent": "qd9c0845bd",
     "parentfield": "linked_charts",
     "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "cbi2joflhf",
+    "parent": "qd9c0845bd",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
+   },
+   {
+    "chart": "1qpoaenup3",
+    "parent": "qd9c0845bd",
+    "parentfield": "linked_charts",
+    "parenttype": "Insights Dashboard v3"
    }
   ],
-  "modified": "2025-06-24 15:47:21.855178",
+  "modified": "2025-06-27 14:57:36.639455",
   "name": "qd9c0845bd",
   "old_name": null,
   "people_with_access": [],
